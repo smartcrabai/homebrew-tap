@@ -1,25 +1,25 @@
 class Cruise < Formula
   desc "YAML-driven coding agent workflow orchestrator"
   homepage "https://github.com/smartcrabai/cruise"
-  version "0.3.5"
+  version "0.3.6"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/smartcrabai/cruise/releases/download/v0.3.5/cruise-aarch64-apple-darwin.tar.xz"
-      sha256 "51ff0a3eacf3b858becb173ac5b28bb636c4f282092aaef05d4c3cb851742d08"
+      url "https://github.com/smartcrabai/cruise/releases/download/v0.3.6/cruise-aarch64-apple-darwin.tar.xz"
+      sha256 "5c74149b68581c690e60e90c12bd1d7f7a2a94cacec2814e4493b109ed8acf28"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/smartcrabai/cruise/releases/download/v0.3.5/cruise-x86_64-apple-darwin.tar.xz"
-      sha256 "a0248d067af0467ba344fe08f1a1c34d935ae17480329d4d2f52b3d0fbc76f4a"
+      url "https://github.com/smartcrabai/cruise/releases/download/v0.3.6/cruise-x86_64-apple-darwin.tar.xz"
+      sha256 "a1e7eb04d87599295161f093422126668dbe11306537fe3cb8bef0d0d803051f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/smartcrabai/cruise/releases/download/v0.3.5/cruise-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ba95f59486e98b29df116d823eee5dd334a6f3aa4d646c9eac931cb06ec01dc6"
+      url "https://github.com/smartcrabai/cruise/releases/download/v0.3.6/cruise-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "6c918071bdf8d3fe12138c5560c34e955fddc2288cba34b94d56f3e508fb7551"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/smartcrabai/cruise/releases/download/v0.3.5/cruise-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "82d104a78e9f20aced6e4f63a14bbde6a1bf5d40fdf93f6b9e75e0ce8f58b544"
+      url "https://github.com/smartcrabai/cruise/releases/download/v0.3.6/cruise-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "47cd78ad86e10187dbdeb1a7d68986c18cc9931aa04ab984cbd66689b6cfadfb"
     end
   end
   license "Apache-2.0"

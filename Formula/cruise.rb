@@ -4,8 +4,8 @@ class Cruise < Formula
   version "0.3.6"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/smartcrabai/cruise/releases/download/v0.3.6/cruise-aarch64-apple-darwin.tar.xz"
-      sha256 "5c74149b68581c690e60e90c12bd1d7f7a2a94cacec2814e4493b109ed8acf28"
+      url "https://github.com/smartcrabai/cruise/archive/refs/tags/v0.3.7.tar.gz"
+      sha256 "08e4f2c9d69e8a16b6ed9e37ecb4668ed9c22c5fc86fdf181169aa292c4d9f12"
     end
     if Hardware::CPU.intel?
       url "https://github.com/smartcrabai/cruise/releases/download/v0.3.6/cruise-x86_64-apple-darwin.tar.xz"

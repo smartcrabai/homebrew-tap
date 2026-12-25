@@ -1,25 +1,25 @@
 class Eht < Formula
   desc "EHT — terminal UI for the jcode coding agent"
   homepage "https://github.com/smartcrabai/eht"
-  version "0.5.0"
+  version "0.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/smartcrabai/eht/releases/download/v0.5.0/eht-aarch64-apple-darwin.tar.xz"
-      sha256 "b7477759f58b016f562110f82b9ff8ace21c3e1ab6b44e9ac0791917f63a8bae"
+      url "https://github.com/smartcrabai/eht/releases/download/v0.6.0/eht-aarch64-apple-darwin.tar.xz"
+      sha256 "397730e4618a7b145da634ba572a341d1e128416dcf1e916d0c0ee6c66888a6b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/smartcrabai/eht/releases/download/v0.5.0/eht-x86_64-apple-darwin.tar.xz"
-      sha256 "129a512379716301c1eb09f86cbad17870db25e5ff0eb53186077c24f6f90c94"
+      url "https://github.com/smartcrabai/eht/releases/download/v0.6.0/eht-x86_64-apple-darwin.tar.xz"
+      sha256 "dd03bdd3426d778b69fe47dccc2f1446204bc8a7901728c15e0edd179f5f330c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/smartcrabai/eht/releases/download/v0.5.0/eht-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "0d08b9e84ac93401c89368f413371f87e7ac803a7a07bb50c4c41407e2713842"
+      url "https://github.com/smartcrabai/eht/releases/download/v0.6.0/eht-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "320b2a64e567236368f754f7dfa1c187bb9d2292163ebf582926b845978545d7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/smartcrabai/eht/releases/download/v0.5.0/eht-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "f933b15eff0557287ffc31e569676d2e54ad8fb8350a4530b64031b0bd2ab005"
+      url "https://github.com/smartcrabai/eht/releases/download/v0.6.0/eht-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "8279d581afa54be8a270e503493f5655b78ac346b9a31d7afade87a67d78e770"
     end
   end
   license "Apache-2.0"

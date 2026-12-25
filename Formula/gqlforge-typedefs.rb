@@ -3,8 +3,8 @@ class GqlforgeTypedefs < Formula
   version "0.1.7"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/smartcrabai/gqlforge/archive/refs/tags/v0.1.10.tar.gz"
-      sha256 "9a3b756a053929920aa45b56737471257cf66823914a47079f90da795c3b014f"
+      url "https://github.com/smartcrabai/gqlforge/archive/refs/tags/v0.1.13.tar.gz"
+      sha256 "ac6536eb1b0324bc3b2c8a748362fc46d4592d73d58e8ad268eb3655e4f66fef"
     end
     if Hardware::CPU.intel?
       url "https://github.com/smartcrabai/gqlforge/releases/download/v0.1.7/gqlforge-typedefs-x86_64-apple-darwin.tar.xz"

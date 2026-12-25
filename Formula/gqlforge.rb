@@ -1,25 +1,25 @@
 class Gqlforge < Formula
   desc "A high-performance GraphQL runtime"
   homepage "https://gqlforge.pages.dev"
-  version "0.1.11"
+  version "0.1.12"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/smartcrabai/gqlforge/releases/download/v0.1.11/gqlforge-aarch64-apple-darwin.tar.xz"
-      sha256 "05623cc859d58ee949be8799dc3bfdd6c41cc7745324dd2f602d8e08663f8e60"
+      url "https://github.com/smartcrabai/gqlforge/releases/download/v0.1.12/gqlforge-aarch64-apple-darwin.tar.xz"
+      sha256 "a26d436296c3ceb57f593fe086e48603d9232bd90da343f4c329ac97422a32f1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/smartcrabai/gqlforge/releases/download/v0.1.11/gqlforge-x86_64-apple-darwin.tar.xz"
-      sha256 "b27e921c94b976a8d91837bb56069f99a1db524b1bd0862f125695d7889dd434"
+      url "https://github.com/smartcrabai/gqlforge/releases/download/v0.1.12/gqlforge-x86_64-apple-darwin.tar.xz"
+      sha256 "18399feffe77724eb68b5a017f9afbc481b2dd8cc2e45ac666a2ee941f68fe5f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/smartcrabai/gqlforge/releases/download/v0.1.11/gqlforge-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "faebc3862f9bf12aba96879efa73fe7dd026af5191c631a2a2d9e2ec4a79b4cd"
+      url "https://github.com/smartcrabai/gqlforge/releases/download/v0.1.12/gqlforge-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "83c8f53711af38cc4e2ac489cce986d5850e41c5de377200b2c64baf0d6e7f93"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/smartcrabai/gqlforge/releases/download/v0.1.11/gqlforge-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c05d55dba2f78db1adbbc494db0e0e26b5bad0377e15867077d137e8b846730c"
+      url "https://github.com/smartcrabai/gqlforge/releases/download/v0.1.12/gqlforge-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3fa0f2931eef3bd460645f616cba337a9fa7fea7fe4ca9c1f786e657632da5f2"
     end
   end
   license "Apache-2.0"
